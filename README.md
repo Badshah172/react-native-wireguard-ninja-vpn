@@ -1,4 +1,4 @@
-# react-native-wireguard-vpn
+# react-native-wireguard- ninja-vpn
 
 A React Native module for implementing WireGuard Ninja VPN functionality in iOS and Android applications. This package provides a native implementation of WireGuard tunneling with a simple JavaScript interface.
 
